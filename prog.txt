@@ -1,0 +1,9 @@
+int add(int a, int b) { return a + b; }
+string greet(string name) { return "Hello, " + name; }
+int main() {
+  int x = 2;
+  int y = 3;
+  string who = "World";
+  print(add(x, y));
+  print(greet(who));
+}
